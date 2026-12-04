@@ -6,15 +6,12 @@
   <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-0D47A1?style=for-the-badge">
 </p>
 
-## whoami
-```bash
-$ cat about_me.txt
-Name    → Dimitri
-Studies → Digital Systems, University of the Peloponnese (Year 2)
-Based   → Greece
-Focus   → Cybersecurity, Networking Fundamentals, AI
-Style   → I like building things and turning ideas into working projects
-```
+## About me
+- Digital Systems student interested in cybersecurity, networking fundamentals and AI
+- Comfortable with C, Python, HTML, CSS and JavaScript
+- Use Kali Linux, Ubuntu and Linux Mint
+- Build projects with AI tools like ChatGPT, and I'm always learning how things work underneath
+- Currently working on small side projects and improving my skills every week
 
 ## Projects
 | Project | What it is |
