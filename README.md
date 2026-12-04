@@ -1,16 +1,29 @@
-## Hi there 👋
+<h1 align="center">Hello, I'm Dimitri 🗡️</h1>
+<p align="center">2nd year Digital Systems student · Cybersecurity · Networking · AI</p>
 
-<!--
-**anyonerushb-pixel/anyonerushb-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-2ND%20YEAR%20STUDENT-29B6F6?style=for-the-badge">
+  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-0D47A1?style=for-the-badge">
+</p>
 
-Here are some ideas to get you started:
+## whoami
+```bash
+$ cat about_me.txt
+Name    → Dimitri
+Studies → Digital Systems, University of the Peloponnese (Year 2)
+Based   → Greece
+Focus   → Cybersecurity, Networking Fundamentals, AI
+Style   → I like building things and turning ideas into working projects
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+| Project | What it is |
+|---|---|
+| [AthensShade](https://github.com/anyonerushb-pixel/AthensShade) | Hackathon project built with a friend (Hackathon gov 3.0) |
+| [HTML project](https://github.com/anyonerushb-pixel/YOUR-HTML-REPO) | One line about what it does |
+
+## Tech
+![Skills](https://skillicons.dev/icons?i=c,python,html,css,js,kali,ubuntu,git,github&theme=dark)
+
+![Linux Mint](https://img.shields.io/badge/Linux%20Mint-0D47A1?style=for-the-badge&logo=linuxmint&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-29B6F6?style=for-the-badge&logo=openai&logoColor=white)
